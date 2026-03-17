@@ -1,3 +1,13 @@
+## Installation Guide
+
+Follow these steps to run the project:
+
+1. Clone the repository
+2. Install required dependencies
+3. Run the application
+
+This guide helps new contributors set up the project quickly.
+
 [![Java](https://img.shields.io/badge/Made%20with-Java-orange)](https://openjdk.java.net)
 
 This projects project contains showcases on GreenCoding in java
